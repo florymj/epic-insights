@@ -27,11 +27,11 @@ export default function StudentDetail({ studentNumber, navigate, api }) {
         </div>
       </div>
       <div className="grid-3" style={{marginBottom:"1.2rem"}}>
-        <div className="card"><div className="kpi-num">{s.ias_last_7_days???"--"}</div><div className="kpi-label">IAs Last 7 Days</div></div>
-        <div className="card"><div className="kpi-num">{s.days_since_last_ia???"--"}</div><div className="kpi-label">Days Since Last IA</div></div>
-        <div className="card"><div className="kpi-num">{s.cumulative_gpa???"--"}</div><div className="kpi-label">Cumulative GPA</div></div>
-        <div className="card"><div className="kpi-num">{s.total_credits_earned???"--"}</div><div className="kpi-label">Credits Earned</div></div>
-        <div className="card"><div className="kpi-num">{s.total_meetings_attended???"--"}</div><div className="kpi-label">Meetings Attended</div></div>
+        <div className="card"><div className="kpi-num">{s.ias_last_7_days ?? "--"}</div><div className="kpi-label">IAs Last 7 Days</div></div>
+        <div className="card"><div className="kpi-num">{s.days_since_last_ia ?? "--"}</div><div className="kpi-label">Days Since Last IA</div></div>
+        <div className="card"><div className="kpi-num">{s.cumulative_gpa ?? "--"}</div><div className="kpi-label">Cumulative GPA</div></div>
+        <div className="card"><div className="kpi-num">{s.total_credits_earned ?? "--"}</div><div className="kpi-label">Credits Earned</div></div>
+        <div className="card"><div className="kpi-num">{s.total_meetings_attended ?? "--"}</div><div className="kpi-label">Meetings Attended</div></div>
         <div className="card"><div className="kpi-num">{s.ilp_complete_date?"Done":"No"}</div><div className="kpi-label">ILP Complete</div></div>
       </div>
       <div className="grid-2">
